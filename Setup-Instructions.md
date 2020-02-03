@@ -1,0 +1,1 @@
+Tmux must be aliased in the shell config for $TERM to be set correctly. In Bash, `alias tmux="tmux -2"`.
